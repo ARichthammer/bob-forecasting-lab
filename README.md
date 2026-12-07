@@ -33,7 +33,7 @@ Zur Verfügung stehen drei Jahre Historie (2023 bis 2025) und einige externe Dat
 | `data/kalender_aktionen.csv` | Feiertage, Anlässe, Fußball-Turniere und die geplanten Handzettel-Aktionen **2023–2026** |
 | `abgabe_vorlage.csv` | Format für eure Prognose 2026 (52 Wochen x 6 Artikel) |
 | `evaluate.py` | Bewertet eure Prognose am Ende |
-| `geschuetzt/loesung_und_test.zip` | Passwortgeschützt: bereinigte Daten und die Ist-Werte 2026. **Erst am Ende öffnen.** |
+| `geschuetzt/loesung_und_test.zip` | Passwortgeschützt: bereinigte Daten und die Ist-Werte 2026. **Erst in Schritt 5 öffnen.** |
 
 ---
 
@@ -176,7 +176,7 @@ Weitere Ideen, wenn Zeit bleibt:
 
 ## Schritt 5: Die Stunde der Wahrheit (ca. 5 Min.)
 
-Wenn die Trainer das Passwort bekannt geben, lasst Bob das Archiv entpacken:
+Die Trainer geben jetzt das Passwort bekannt. Lasst Bob damit das Archiv entpacken:
 
 ```
 Entpacke geschuetzt/loesung_und_test.zip mit dem Passwort <PASSWORT> in den
@@ -234,3 +234,4 @@ Wer nach dem Lab weitermachen will, kann Bob nach diesen Verfahren fragen:
 - **Fragt nach:** „Warum hast du das so gemacht?“ oder „Erkläre mir das Ergebnis, als wäre ich kein Data Scientist.“
 - **Kleine Schritte:** lieber mehrere kurze Aufträge als einen riesigen.
 - **Fehlermeldungen?** Einfach an Bob weitergeben: „Das Skript bricht mit diesem Fehler ab, bitte beheben.“
+- Viel Erfolg bei der Prognose2026!
